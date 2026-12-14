@@ -2,6 +2,7 @@ import type { PageServerLoad } from './$types';
 import { fetchPosts, cardImageUrl } from '$lib/api/cms';
 import { lexicalExcerpt } from '$lib/utils/lexical';
 import categoriesJson from '$lib/data/categories.json';
+import { POSTS_PER_PAGE } from './constants';
 
 const categoryMap = new Map(
   categoriesJson.docs.map((c) => [c.id, { title: c.title, slug: c.slug }])
@@ -22,7 +23,7 @@ export const load: PageServerLoad = async ({ fetch, url, setHeaders, isDataReque
     ? categoriesJson.docs.find((c) => c.slug === categorySlug)?.id
     : undefined;
 
-  const listing = fetchPosts(fetch, { page, limit: 9, categoryId }).then((data) => ({
+  const listing = fetchPosts(fetch, { page, limit: POSTS_PER_PAGE, categoryId }).then((data) => ({
     posts: data.docs.map((post) => {
       const rawCat = post.categories[0];
       const cat =

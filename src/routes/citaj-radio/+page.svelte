@@ -5,11 +5,13 @@
   import ArticleGrid from '$lib/components/ArticleGrid.svelte';
   import Seo from '$lib/components/Seo.svelte';
   import { page } from '$app/state';
+  import { POSTS_PER_PAGE } from './constants';
 
   let { data } = $props();
 
-  // 9 = limit iz +page.server.ts
-  const skeletonItems = Array.from({ length: 9 }, (_, i) => ({ href: `__skeleton__${i}` }));
+  const skeletonItems = Array.from({ length: POSTS_PER_PAGE }, (_, i) => ({
+    href: `__skeleton__${i}`,
+  }));
 
   const activeCategory = $derived(page.url.searchParams.get('kategorija') ?? 'sve');
 
