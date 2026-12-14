@@ -5,7 +5,7 @@
 {#if consent.open}
   <section class="consent" aria-label="Kolačići">
     <p>
-      Smijemo li brojati posjete Google Analyticsom? Postavlja kolačiće.
+      Smijemo li brojati posjete? Za to nam trebaju kolačići.
       <a href="/privatnost">više</a>
     </p>
     <div class="actions">
