@@ -61,9 +61,9 @@
   }
 
   .intro-text {
-    font-size: var(--text-body);
-    font-weight: 400;
-    line-height: 1.7;
+    font-size: var(--text-prose);
+    font-weight: var(--weight-prose);
+    line-height: var(--leading-prose);
     max-width: 600px;
     margin-bottom: 1rem;
   }
@@ -142,7 +142,7 @@
 
   .crew-card__desc {
     font-size: var(--text-body);
-    line-height: 1.5;
+    line-height: var(--leading-prose);
     margin-top: 0.25rem;
     color: rgb(0 0 0 / 0.7);
   }

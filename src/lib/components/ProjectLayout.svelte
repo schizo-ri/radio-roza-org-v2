@@ -80,8 +80,9 @@
   }
 
   .page :global(.project-desc) {
-    font-size: var(--text-body);
-    line-height: 1.7;
+    font-size: var(--text-prose);
+    font-weight: var(--weight-prose);
+    line-height: var(--leading-prose);
   }
 
   .page :global(.project-meta) {
@@ -89,7 +90,7 @@
     grid-template-columns: auto 1fr;
     gap: 0.25rem 1rem;
     font-size: var(--text-body);
-    line-height: 1.5;
+    line-height: var(--leading-prose);
   }
 
   .page :global(.project-meta dt) {
@@ -118,8 +119,9 @@
   }
 
   .page :global(.project-content p) {
-    font-size: var(--text-body);
-    line-height: 2;
+    font-size: var(--text-prose);
+    font-weight: var(--weight-prose);
+    line-height: var(--leading-prose);
   }
 
   .page :global(.project-content hr) {
@@ -133,8 +135,9 @@
   }
 
   .page :global(.project-list) {
-    font-size: var(--text-body);
-    line-height: 2;
+    font-size: var(--text-prose);
+    font-weight: var(--weight-prose);
+    line-height: var(--leading-prose);
     padding-left: 1.5rem;
     display: flex;
     flex-direction: column;

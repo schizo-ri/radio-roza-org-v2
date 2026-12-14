@@ -131,8 +131,9 @@
   }
 
   .show-desc {
-    font-size: var(--text-body);
-    line-height: 1.5;
+    font-size: var(--text-prose);
+    font-weight: var(--weight-prose);
+    line-height: var(--leading-prose);
     white-space: pre-line;
   }
 

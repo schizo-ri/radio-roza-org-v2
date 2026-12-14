@@ -37,6 +37,14 @@
      ~14px mobile → ~16px at 1280px → 16px max */
   --text-body: clamp(0.875rem, 1.25vw, 1rem);
 
+  /* Running text: paragraphs on o-nama, articles, projects, privacy.
+     Bigger than --text-body, closer to the design (~20px at 1280px).
+     16px mobile → ~18px at 800px → 20px from 1280px (→ 22px at 2560px via root).
+     Weight 500: a touch heavier than 400, as in the design, without going bold. */
+  --text-prose: clamp(1rem, 0.875rem + 0.5vw, 1.25rem);
+  --weight-prose: 500;
+  --leading-prose: 1.4;
+
   /* Dates, author names, tag labels, read time — PT Mono
      Fixed, no scaling needed: 12px */
   --text-meta: 0.75rem;

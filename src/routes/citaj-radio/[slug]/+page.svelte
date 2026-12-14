@@ -180,11 +180,12 @@
     flex-direction: column;
     gap: 1em;
     min-width: 0;
-    font-size: var(--text-body);
+    font-size: var(--text-prose);
+    font-weight: var(--weight-prose);
   }
 
   .article-body :global(p) {
-    line-height: 1.7;
+    line-height: var(--leading-prose);
     color: rgb(0 0 0 / 0.85);
     margin: 0;
   }
@@ -344,10 +345,6 @@
     .no-image .article-title {
       font-size: var(--text-display);
       line-height: 1.05;
-    }
-
-    .article-body {
-      font-size: 1.125rem;
     }
   }
 

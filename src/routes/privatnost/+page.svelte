@@ -69,7 +69,9 @@
   p {
     max-width: 68ch;
     margin-bottom: 0.75rem;
-    line-height: 1.65;
+    font-size: var(--text-prose);
+    font-weight: var(--weight-prose);
+    line-height: var(--leading-prose);
   }
 
   a {

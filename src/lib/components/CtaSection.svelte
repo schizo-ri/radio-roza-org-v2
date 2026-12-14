@@ -176,7 +176,7 @@
   .cta-body {
     font-size: var(--text-body);
     color: rgb(0 0 0 / 0.7);
-    line-height: 1.6;
+    line-height: var(--leading-prose);
   }
 
   .cta-meta {

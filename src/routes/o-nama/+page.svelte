@@ -156,9 +156,9 @@
   }
 
   .intro-text {
-    font-size: var(--text-body);
-    font-weight: 400;
-    line-height: 1.7;
+    font-size: var(--text-prose);
+    font-weight: var(--weight-prose);
+    line-height: var(--leading-prose);
     max-width: 600px;
     margin-bottom: 1rem;
   }
@@ -276,8 +276,9 @@
 
   .block-text p,
   .block-body {
-    font-size: var(--text-body);
-    line-height: 2;
+    font-size: var(--text-prose);
+    font-weight: var(--weight-prose);
+    line-height: var(--leading-prose);
   }
 
   /* ── Link section (crew / projekti) ── */

@@ -155,9 +155,10 @@
   }
 
   blockquote {
-    font-size: var(--text-body);
+    font-size: var(--text-prose);
+    font-weight: var(--weight-prose);
     font-style: italic;
-    line-height: 1.8;
+    line-height: var(--leading-prose);
     padding: 1rem 1.25rem;
     border-left: 2px solid var(--color-black);
     display: flex;

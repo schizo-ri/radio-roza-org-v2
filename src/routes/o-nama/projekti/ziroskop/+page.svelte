@@ -94,7 +94,8 @@
 
 <style>
   .contact {
-    font-size: var(--text-body);
-    line-height: 1.7;
+    font-size: var(--text-prose);
+    font-weight: var(--weight-prose);
+    line-height: var(--leading-prose);
   }
 </style>
